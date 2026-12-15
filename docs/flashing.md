@@ -1,17 +1,22 @@
 # Flashing instructions
 
-1. Obtain the official HA1G firmware from Ailunce.
-2. Confirm that it matches the original SHA-256 value in
-   `evidence/firmware-hashes.txt`.
-3. Make an untouched backup copy of the original firmware.
-4. Apply the patch only to the exact supported firmware version.
-5. Use the official Ailunce/Retevis CPS firmware-update procedure.
-6. Do not disconnect power or the programming cable during flashing.
-7. Stop if the CPS rejects the image.
-8. Keep the original firmware available for recovery.
+## Requirements
 
-The maintainer reports successful operation on one HA1G after flashing the
-patched image.
+- Windows, macOS, or Linux computer
+- Python 3 installed
+- Official HA1G firmware file
+- HA1G programming cable
+- Official Ailunce/Retevis CPS software
 
-This does not guarantee compatibility, regulatory compliance, or recoverability
-on other radios.
+## Create the patched firmware
+
+Download the official firmware from Ailunce and verify that its SHA-256 matches
+the value in `evidence/firmware-hashes.txt`.
+
+Download the file `patches/ha1g_patch_portable.py` from this repository and place
+it in the same folder as the original firmware.
+
+Open a terminal or command prompt in that folder and run:
+
+```text
+python ha1g_patch_portable.py HA1G_V1.01.14.002_20260422.bin
