@@ -21,14 +21,16 @@ currently selected zone and its programmed channels.
 ## Patch status
 
 The patch was analyzed and tested in emulation and with synthetic zone/channel
-cases. The maintainer has also flashed the patched image to an HA1G and reports
-that it operates correctly in the described use cases.
+cases.
+
+The maintainer also flashed the patched image to an HA1G and reports that it
+operates correctly in the described use cases.
 
 This is user-reported physical validation on one radio, not manufacturer
 certification or a guarantee for every hardware revision, region, or codeplug.
+
 Flashing can disable a radio. Keep the original firmware and a working
 programming cable available.
-
 
 ## Supported firmware
 
