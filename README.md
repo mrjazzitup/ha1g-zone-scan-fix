@@ -20,14 +20,15 @@ currently selected zone and its programmed channels.
 
 ## Patch status
 
-The patch was analyzed and tested in emulation with multiple zone and channel
-layouts.
+The patch was analyzed and tested in emulation and with synthetic zone/channel
+cases. The maintainer has also flashed the patched image to an HA1G and reports
+that it operates correctly in the described use cases.
 
-Physical flashing, physical radio operation, and recovery have not been
-independently verified.
+This is user-reported physical validation on one radio, not manufacturer
+certification or a guarantee for every hardware revision, region, or codeplug.
+Flashing can disable a radio. Keep the original firmware and a working
+programming cable available.
 
-This is experimental firmware work. Flashing can disable a radio. Keep the
-original official firmware and codeplug before testing.
 
 ## Supported firmware
 
