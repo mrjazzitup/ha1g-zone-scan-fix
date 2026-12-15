@@ -50,7 +50,7 @@ def main():
 
     if actual_hash != ORIGINAL_HASH:
         raise SystemExit(
-            "拒 Patch stopped: this is not the exact supported firmware.\n"
+            "Patch stopped: this is not the exact supported firmware.\n"
             f"Expected SHA-256: {ORIGINAL_HASH}\n"
             f"Found SHA-256:    {actual_hash}"
         )
