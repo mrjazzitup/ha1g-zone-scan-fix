@@ -1,0 +1,11 @@
+Supported original firmware:
+HA1G_V1.01.14.002_20260422.bin
+
+SHA-256:
+267bee83b844d99f76a008ab2698a822c78fd8fecc27ab6cd79e4f869e8f2d77
+
+Experimental patch output:
+HA1G_V1.01.14.002_20260422_zone_scan_UNTESTED.bin
+
+SHA-256:
+3588067262b9f807bef3689be5dddadf84ff7a7e4d5ce4ec080a3c1a0028b8d1
