@@ -4,80 +4,50 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>HA1G Zone/Scan Firmware Research</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 850px;
-      margin: 40px auto;
-      padding: 0 20px;
-      line-height: 1.6;
-    }
-
-    .warning {
-      border-left: 5px solid #b00000;
-      background: #fff3f3;
-      padding: 15px;
-    }
-  </style>
 </head>
 <body>
   <h1>Ailunce HA1G Zone/Scan Firmware Research</h1>
 
   <p>
-    Independent community documentation of a reported HA1G zone and
+    Independent community project documenting a reported HA1G zone and
     scan-navigation problem.
   </p>
 
-  <div class="warning">
-    <strong>Experimental:</strong>
-    The maintainer reports successful physical testing on one HA1G.
-    This project is not manufacturer-tested or endorsed and is not a guarantee
-    for every radio, hardware revision, region, or codeplug.
-    Keep the original official firmware.
-  </div>
-
-  <h2>Reported behavior</h2>
-
   <p>
-    Scan and channel navigation could leave the selected zone and enter another
-    zone's channels or scan list, particularly in airband zones.
+    <strong>Warning:</strong> This is unofficial firmware. The maintainer
+    reports successfully flashing and using it on one HA1G. This is not
+    manufacturer-certified and is not a guarantee for every radio.
   </p>
 
-  <h2>Documentation</h2>
-
+  <h2>Instructions and files</h2>
   <ul>
-    <li><a href="docs/flashing.md">Flashing instructions</a></li>
-    <li><a href="docs/testing.md">Testing instructions</a></li>
-    <li><a href="docs/recovery.md">Recovery instructions</a></li>
-    <li><a href="evidence/firmware-hashes.txt">Firmware hashes</a></li>
+    <li><a href="https://github.com/mrjazzitup/ha1g-zone-scan-fix/blob/main/docs/patching.md">Create the patched firmware</a></li>
+    <li><a href="https://github.com/mrjazzitup/ha1g-zone-scan-fix/blob/main/docs/flashing.md">Flash the radio</a></li>
+    <li><a href="https://github.com/mrjazzitup/ha1g-zone-scan-fix/blob/main/docs/testing.md">Testing instructions</a></li>
+    <li><a href="https://github.com/mrjazzitup/ha1g-zone-scan-fix/blob/main/docs/recovery.md">Recovery instructions</a></li>
+    <li><a href="https://github.com/mrjazzitup/ha1g-zone-scan-fix/blob/main/evidence/firmware-hashes.txt">Firmware hashes</a></li>
+    <li><a href="https://github.com/mrjazzitup/ha1g-zone-scan-fix/blob/main/patches/ha1g_patch_portable.py">Patch script</a></li>
   </ul>
 
-  <h2>Development disclosure</h2>
-
   <p>
-    Firmware analysis, reverse engineering, patch generation, testing scripts,
-    and documentation were performed with assistance from OpenAI ChatGPT.
-    The maintainer supplied the source material and reviewed the changes.
+    Firmware analysis and patch creation were done with assistance from
+    OpenAI ChatGPT. The maintainer supplied the firmware, codeplug, reported
+    symptoms, and test requirements, and reviewed the changes.
   </p>
 
   <p>
-    This project is not affiliated with, sponsored by, or endorsed by Retevis
-    or Ailunce.
+    This independent project is not affiliated with or endorsed by Retevis
+    or Ailunce. The complete firmware binary is not hosted here.
   </p>
 
-  <h2>Official references</h2>
+  <p>
+    Official firmware:
+    <a href="https://www.ailunce.com/Supports/HA1G/Software">Ailunce HA1G support page</a>
+  </p>
 
-  <ul>
-    <li>
-      <a href="https://www.ailunce.com/Supports/HA1G/Software">
-        Ailunce HA1G firmware page
-      </a>
-    </li>
-    <li>
-      <a href="https://www.ailunce.com/Assets/file/Ailunce-HA1G-HA1UV-Firmware-Update-Operation.pdf">
-        Official firmware update procedure
-      </a>
-    </li>
-  </ul>
+  <p>
+    Official update guide:
+    <a href="https://www.ailunce.com/Assets/file/Ailunce-HA1G-HA1UV-Firmware-Update-Operation.pdf">Ailunce firmware update instructions</a>
+  </p>
 </body>
 </html>
