@@ -1,100 +1,78 @@
 # Ailunce HA1G Zone/Scan Firmware Research
 
-This independent community project documents a reproducible Ailunce HA1G
-firmware behavior involving zone selection, channel navigation, and scan-list
-handling.
+This independent community project documents a reported HA1G firmware problem
+with zone selection, channel navigation, and scanning.
 
 This project is not affiliated with, sponsored by, or endorsed by Retevis or
 Ailunce.
 
 ## Reported behavior
 
-Users reported that selecting a zone and pressing Scan could scan channels from
-another zone.
-
-In airband zones, pressing Scan, using the channel arrows, or turning the
-channel knob could also enter an unrelated scan list.
-
-The intended behavior is that scanning and channel navigation remain within the
-currently selected zone and its programmed channels.
+Users reported that pressing Scan could scan channels from another zone. In
+airband zones, pressing Scan, using the channel arrows, or turning the channel
+knob could also enter an unrelated scan list.
 
 ## Patch status
 
-The patch was analyzed and tested in emulation and with synthetic zone/channel
-cases.
+The patch was analyzed and tested in emulation with multiple zone and channel
+layouts. The maintainer also flashed the patched image to an HA1G and reports
+that it works for the described problem.
 
-The maintainer also flashed the patched image to an HA1G and reports that it
-operates correctly in the described use cases.
+The physical test was on one radio. It is not manufacturer certification or a
+guarantee for every hardware revision, region, or codeplug.
 
-This is user-reported physical validation on one radio, not manufacturer
-certification or a guarantee for every hardware revision, region, or codeplug.
+## Instructions and files
 
-Flashing can disable a radio. Keep the original firmware and a working
-programming cable available.
+- [Create the patched firmware file](docs/patching.md)
+- [Flash the radio](docs/flashing.md)
+- [Testing instructions](docs/testing.md)
+- [Recovery instructions](docs/recovery.md)
+- [Firmware hashes](evidence/firmware-hashes.txt)
+- [Patch script](patches/ha1g_patch_portable.py)
 
-## Supported firmware
+The complete firmware binary is not included. Obtain the official firmware
+from Ailunce and use the patch script in this repository.
 
-The patch applies only to this exact original firmware:
+## Supported firmware and SHA-256 hashes
 
-Filename:
+The patch script accepts only this original firmware:
 
-HA1G_V1.01.14.002_20260422.bin
+Filename: HA1G_V1.01.14.002_20260422.bin
 
 Original SHA-256:
-
 267bee83b844d99f76a008ab2698a822c78fd8fecc27ab6cd79e4f869e8f2d77
 
-Experimental patched output SHA-256:
-
+Patched firmware SHA-256:
 3588067262b9f807bef3689be5dddadf84ff7a7e4d5ce4ec080a3c1a0028b8d1
 
-Do not apply the patch to a different firmware version or hardware revision.
-
-## Documentation
-
-- Flashing instructions: `docs/flashing.md`
-- Testing instructions: `docs/testing.md`
-- Recovery instructions: `docs/recovery.md`
-- Firmware hashes: `evidence/firmware-hashes.txt`
+Do not use the patch on a different firmware version.
 
 ## Support history
 
-The maintainer reported this behavior to Retevis repeatedly beginning in March
-2026 and requested a firmware correction.
+The maintainer reports contacting Retevis repeatedly beginning in March 2026
+to request a firmware correction. This repository documents the reported
+problem, the patch, and the maintainer's test result.
 
-This project records the reported behavior, analysis, testing material, and
-community patch.
-
-Any published correspondence should have names, email addresses, order
-numbers, and other private information removed.
+Remove names, email addresses, order numbers, and other private information
+before publishing any correspondence.
 
 ## Development disclosure
 
 Firmware analysis, reverse engineering, patch generation, testing scripts, and
-documentation were performed with assistance from OpenAI ChatGPT.
+documentation were created with assistance from OpenAI ChatGPT. The maintainer
+provided the firmware, codeplug, reported symptoms, and test requirements, and
+reviewed the changes.
 
-The project maintainer supplied the firmware, codeplug, reported symptoms, and
-testing requirements, and reviewed the resulting changes.
-
-ChatGPT assisted with technical analysis and code generation. It did not
-independently own, test, certify, or endorse the resulting firmware.
-
-OpenAI, ChatGPT, Retevis, and Ailunce have not endorsed, certified, or tested
-this project.
+OpenAI, ChatGPT, Retevis, and Ailunce have not endorsed or certified this
+project.
 
 ## Copyright and licensing
 
 The original Ailunce/Retevis firmware is treated as proprietary copyrighted
-software.
+software. No public redistribution license was located.
 
-No public redistribution license was located.
-
-The license in this repository applies only to original documentation and
-scripts created for this project. It does not grant rights to copy, modify, or
-redistribute proprietary Ailunce/Retevis firmware.
-
-Users should obtain the official firmware directly from Ailunce and apply any
-patch only if legally permitted in their jurisdiction.
+The LICENSE in this repository applies only to original project materials. It
+does not grant rights to copy, modify, or redistribute the original firmware.
 
 ## Official references
 
@@ -103,9 +81,6 @@ patch only if legally permitted in their jurisdiction.
 
 ## Disclaimer
 
-Use this material at your own risk.
-
-No guarantee is made that the patch will work on any particular radio, firmware
-version, hardware revision, region, or codeplug.
-
-Verify all radio operation and regulatory requirements before transmitting.
+Use this material at your own risk. The patch is not guaranteed to work with
+every radio, firmware version, hardware revision, region, or codeplug. Check
+radio operation and applicable regulations before transmitting.
