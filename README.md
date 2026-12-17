@@ -53,9 +53,6 @@ The maintainer reports contacting Retevis repeatedly beginning in March 2026
 to request a firmware correction. This repository documents the reported
 problem, the patch, and the maintainer's test result.
 
-Remove names, email addresses, order numbers, and other private information
-before publishing any correspondence.
-
 ## Development disclosure
 
 Firmware analysis, reverse engineering, patch generation, testing scripts, and
